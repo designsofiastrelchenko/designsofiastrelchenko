@@ -70,5 +70,3 @@ Focused on:
     <img src="https://cdn.simpleicons.org/behance" width="32" height="32" />
   </a>
 </p>
-
----

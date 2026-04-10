@@ -72,7 +72,3 @@ Focused on:
 </p>
 
 ---
-
-<p align="center">
-  <i>Open to product design opportunities ✨</i>
-</p>
